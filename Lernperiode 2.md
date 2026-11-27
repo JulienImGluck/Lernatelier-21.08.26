@@ -96,3 +96,20 @@ Ich habe heute okey gearbeitet, ich habe C# gelernt und nochmals mein Projekt an
 
 ### Reflexion nächste Lektion
 Ich möchte weiterlernen im C#, weil ich mich immmernochnicht so gut auskenne und ich schaue ob ich es dann gut kann und dann lerne ich eine neue Programmiersprache.
+
+---
+
+## 27.11.26
+
+### Noten
+Ich habe keine Noten mehr zurück bekommen, weil wir keine Tests hatten in letzter Zeit.
+
+### Veränderungen
+Ich möchte heute gleich arbeiten wie letztes mal, aber einfach einbisschen besser, fokusierter.
+
+### Generelle Ziele
+- [ ] C# Kenntnisse verbesser
+- [ ] Präsentation vom Projekt beenden
+
+### Reflexion
+### Reflexion nächste Lektion
