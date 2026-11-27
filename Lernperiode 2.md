@@ -112,4 +112,7 @@ Ich möchte heute gleich arbeiten wie letztes mal, aber einfach einbisschen bess
 - [ ] Präsentation vom Projekt beenden
 
 ### Reflexion
+Ich habe heute wieder okey gearbeitet, es gibt jedoch immernoch verbesserungspotenzial. Ich muss unbedingt irgendwie tranieren, dass ich mich auf lange Zeit konzentrieren kann.
+
 ### Reflexion nächste Lektion
+Ich will schauen, dass ich dann vielleicht irgendwie tranieren kann, mich auf lange Zeit zu konzentrieren.
