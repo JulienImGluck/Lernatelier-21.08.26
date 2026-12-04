@@ -116,3 +116,21 @@ Ich habe heute wieder okey gearbeitet, es gibt jedoch immernoch verbesserungspot
 
 ### Reflexion nächste Lektion
 Ich will schauen, dass ich dann vielleicht irgendwie tranieren kann, mich auf lange Zeit zu konzentrieren.
+
+---
+
+## 04.12.26
+
+### Noten
+Wir haben wieder in der letzten Zeit keine Noten gehabet, jedoch haben wir übernächste Woche am Dienstag den Test zum Modul 162
+
+### Veränderungen
+Ich möchte heute konzentriert bleiben auf lange Zeit, an meinen Zielen Genau arbeiten und Musikhören dabei
+
+### Generelle Ziele
+- [ ] Aufgaben vom Dienstag noch fertig machen.
+- [ ] Pausen sauber einteilen
+
+### Reflexion
+
+### Reflexion nächste Lektion
