@@ -132,5 +132,25 @@ Ich möchte heute konzentriert bleiben auf lange Zeit, an meinen Zielen Genau ar
 - [ ] Pausen sauber einteilen
 
 ### Reflexion
+Ich habe gut gearbeitet, ich habe alle meine Ziele geschafft, jedoch arbeite ich immernoch an meiner Konzentration.
+
+### Reflexion nächste Lektion
+Ich möchte meine Ziele dann auch erledigen und weiter an meiner Konzentration arbeiten.
+
+---
+
+## 11.12.26
+
+### Noten
+Ich habe immernoch keine Noten zurückbekommen, jedoch haben wir nächste Woche ein Test zum Modul 162.
+
+### Veränderungen
+Ich arbeite heute weiter an meiner Konzentration, sodass sie immer besser wird und ich erledige meine Ziele.
+
+### Generelle Ziele
+- [ ] Konzentration verbessern
+- [ ] OBA von Modul 162 beenden
+
+### Reflexion
 
 ### Reflexion nächste Lektion
