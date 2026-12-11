@@ -152,5 +152,7 @@ Ich arbeite heute weiter an meiner Konzentration, sodass sie immer besser wird u
 - [ ] OBA von Modul 162 beenden
 
 ### Reflexion
+Ich habe heute gut gearbeitet, die Konzentration ist lange geblieben. Ich finde sie wurde jetzt über die Freitage immer besser. Ich habe ebenfalls alles meine Aufgaben gemacht.
 
 ### Reflexion nächste Lektion
+Ich möchte immernoch weiter an meiner Konzentration arbeiten und weiter in den Modulen kommen.
