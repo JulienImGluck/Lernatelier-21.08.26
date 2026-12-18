@@ -156,3 +156,22 @@ Ich habe heute gut gearbeitet, die Konzentration ist lange geblieben. Ich finde 
 
 ### Reflexion nächste Lektion
 Ich möchte immernoch weiter an meiner Konzentration arbeiten und weiter in den Modulen kommen.
+
+
+---
+
+## 18.12.2026
+
+### Noten
+Wir hatten diese Woche am Dienstag den Modul 162 Test. Ich habe ein gutes Gefühl bei dem, ich finde er ist gar nicht so schlecht gelofen. Die Note haben wir aber noch nicht zurück bekommen.
+
+### Veränderungen
+Ich möchte heute weiter an meiner Konzentration arbeiten und versuchen sie zu verbessern. Ebenfalls möchte ich versuchen meine Ziele alle fertig zu machen.
+
+### Generelle Ziele
+- [ ] Konzentration verbessern
+- [ ] Modul 117 weiterarbeiten
+
+### Reflexion
+
+### Reflexion nächste Lektion
