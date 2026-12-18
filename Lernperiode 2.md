@@ -173,5 +173,7 @@ Ich möchte heute weiter an meiner Konzentration arbeiten und versuchen sie zu v
 - [ ] Modul 117 weiterarbeiten
 
 ### Reflexion
+Ich habe heute okey gearbeitet, die Konzentration ist immernoch nicht perfekt, aber ich bin dran.
 
 ### Reflexion nächste Lektion
+Ich möchte dann nach den Ferien wieder schauen ob ich gut mit den Lektion's Aufträgen voran komme oder ob ich noch weiterarbeiten muss. Ebenfalls arbeite ich immernoch weiter an meiner Konzentration.
